@@ -1,4 +1,4 @@
-# 위로(慰勞, WELOve)
+## 개요
 '사랑' 크라우드 소싱 프로젝트
 
 
@@ -43,7 +43,7 @@ https://code-for-korea.slack.com/archives/C05NCGCMWS2
 
 
 ## 검토 도메인 (Slack에 자유롭게 제안 부탁 드립니다.)
-* 
+* 청소년
 * 중년 남성
 * 다문화가정
 * 대학생
